@@ -1,4 +1,3 @@
-
 ## [Úvod](https://libcas.github.io/Metodika-Dataspecer/) 
 
 Účel metodiky a předpoklady pro její použití
