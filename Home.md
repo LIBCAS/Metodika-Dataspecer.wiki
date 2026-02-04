@@ -52,4 +52,28 @@ Uživatelský editor modelu (pro editaci aplikačních profilů a slovníků)
 
 ## [Slovník pojmů](https://libcas.github.io/Metodika-Dataspecer/slovn%C3%ADk-pojm%C5%AF/)
 
+[Aplikační profil](https://libcas.github.io/Metodika-Dataspecer/slovn%C3%ADk-pojm%C5%AF/#aplikacni-profil)
+
+[Atribut](https://libcas.github.io/Metodika-Dataspecer/slovn%C3%ADk-pojm%C5%AF/#aplikacni-profil)
+
+[International resource identifier (IRI)](https://libcas.github.io/Metodika-Dataspecer/slovn%C3%ADk-pojm%C5%AF/#international-resource-identifier-iri)
+
+[Cross-Origin Resource (CORS)](https://libcas.github.io/Metodika-Dataspecer/slovn%C3%ADk-pojm%C5%AF/#cross-origin-resource-sharing-cors)
+
+[Kardinalita](https://libcas.github.io/Metodika-Dataspecer/slovn%C3%ADk-pojm%C5%AF/#kardinalita)
+
+[RDF](https://libcas.github.io/Metodika-Dataspecer/slovn%C3%ADk-pojm%C5%AF/#rdf)
+
+[Řízený slovník](https://libcas.github.io/Metodika-Dataspecer/slovn%C3%ADk-pojm%C5%AF/#rizeny-slovnik)
+
+[Sémantické datové specfikace](https://libcas.github.io/Metodika-Dataspecer/slovn%C3%ADk-pojm%C5%AF/#semanticke-datove-specifikace)
+
+[Slovník](https://libcas.github.io/Metodika-Dataspecer/slovn%C3%ADk-pojm%C5%AF/#slovnik)
+
+[Třída(class](https://libcas.github.io/Metodika-Dataspecer/slovn%C3%ADk-pojm%C5%AF/#trida-class)
+
+[Vztah](https://libcas.github.io/Metodika-Dataspecer/slovn%C3%ADk-pojm%C5%AF/#vztah)
+
+
+
 
