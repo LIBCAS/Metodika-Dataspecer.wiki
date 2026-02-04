@@ -51,6 +51,7 @@ Uživatelský editor modelu (pro editaci aplikačních profilů a slovníků)
 [Přidání vztahů mezi třídami](https://libcas.github.io/Metodika-Dataspecer/aplika%C4%8Dn%C3%AD-profily/#pridani-vztahu-mezi-tridami)
 
 ## [Slovník pojmů](https://libcas.github.io/Metodika-Dataspecer/slovn%C3%ADk-pojm%C5%AF/)
+Slovník pojmů obsahuje přehled základních pojmů používaných při datovém modelování v [nástroji Dataspecer](https://libcas.github.io/Metodika-Dataspecer/dataspecer/).
 
 [Aplikační profil](https://libcas.github.io/Metodika-Dataspecer/slovn%C3%ADk-pojm%C5%AF/#aplikacni-profil)
 
